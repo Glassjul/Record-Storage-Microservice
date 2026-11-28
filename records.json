@@ -1,8 +1,0 @@
-{
-  "REQ-0001": {
-    "name": "Test Adopter",
-    "email": "test@example.com",
-    "dog_name": "Bella",
-    "request_type": "adopt"
-  }
-}

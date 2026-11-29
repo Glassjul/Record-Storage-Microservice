@@ -69,6 +69,16 @@ def create_record():
 
     return jsonify({"status": "saved", "id": new_id}), 201
 
+@app.route("/records", methods=["GET"])
+def list_records():
+    """Return every saved record, each with its ID."""
+    records = load_records()
+    record_list = []
+    for record_id in records:
+        record_with_id = {"id": record_id}
+        record_with_id.update(records[record_id])
+        record_list.append(record_with_id)
+    return jsonify({"status": "found", "records": record_list}), 200
 
 # Look up a record by its ID
 # The main program sends a GET request, for example /records/REQ-0001

@@ -2,6 +2,16 @@
 
 Saves records and returns them by ID. Records are kept in `records.json`, so they are still available after the service restarts.
 
+## List all records
+
+**Request:** `GET /records`
+
+**Response (200):**
+
+```json
+{"status": "found", "records": [{"id": "REQ-0001", "name": "Jane Doe", "email": "jane@example.com", "dog_name": "Bella", "request_type": "adopt"}]}
+```
+
 ## How to run
 
 ```
